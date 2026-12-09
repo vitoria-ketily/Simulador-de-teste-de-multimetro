@@ -1,1 +1,0 @@
-# Simulador-de-teste-de-multimetro
